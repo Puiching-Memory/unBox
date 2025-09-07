@@ -1,0 +1,6 @@
+ursina==8.1.1 # python3.12及以上
+nuitka==2.7.13
+
+# 暂时不支持3.13,3.12，因为https://github.com/Nuitka/Nuitka/issues/3459
+# 这似乎在2.8中修复了
+# python -m pip install -U --force-reinstall "https://github.com/Nuitka/Nuitka/archive/factory.zip"
